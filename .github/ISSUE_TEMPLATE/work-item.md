@@ -1,23 +1,24 @@
 ---
 name: Work item
-about: Track an engineering outcome, decision, or bug with owner intent preserved.
+about: Track an outcome, decision or bug and preserve the original request.
 ---
 
 ## Outcome
-<!-- 1–2 sentences: what should be true when this is done. Keep it atomic. -->
+<!-- State one observable result in one or two sentences. -->
 
 ## Owner intent
-<!-- Short verbatim excerpts of what the owner actually said or wrote (key intent, constraints, preferences — not full transcripts). Omit if written directly by the owner. -->
+<!-- Quote only the key words and corrections safe to share here.
+Omit if the owner wrote this issue. -->
 
 ## Scope & constraints
-<!-- Key boundaries, holds, reproduction steps (for bugs), or verified links to related issues/PRs. Omit if trivial. -->
+<!-- Include limits, holds, reproduction steps and verified links as needed. -->
 
 ## Sources & references
-<!-- Direct research URLs from Dot, web agents, or T3 (exact sections/timestamps where available). Keep private references out of public issues. -->
+<!-- Link primary sources with exact sections or times. Keep private references out of public issues. -->
 - [Source title](URL) — what it establishes.
 
 ## Acceptance
-<!-- Observable outcomes or checks that prove this works in real use. -->
+<!-- How will you verify the result in use? -->
 - [ ]
 
 **Involved agents:**
