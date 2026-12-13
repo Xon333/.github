@@ -1,41 +1,31 @@
-<!--
-<Explain the subject at about 80% of the way to ASD-STE100 Simplified Technical English.
-Use short sentences. Use active voice. One idea per sentence.
-Use simple, common words. Explain only unfamiliar or project-specific terms.
-When giving steps, put them in order, one action per step.>
-
-Use a conventional title in plain language. Solve one problem for the owner or
-maintainer. Keep bullets to 1–2 lines. Leave code details to the diff.
--->
+<!-- Use a conventional title and plain, active sentences. One idea per sentence.
+Explain unfamiliar terms. Number steps in order, one action per step.
+Keep bullets to two lines. Keep private details out of public PRs. -->
 
 ## Problem
 
-<!-- In 1–2 short sentences, state what happens and what the owner or issue expects. -->
+<!-- What happens? What should happen? Use one or two sentences. -->
 
 ## Change
 
-<!-- Explain the practical result and why it helps.
-GOOD: Large reports now load in full because the reader no longer cuts off long files.
-BAD: Edited loader.rs, updated config.rs and added cases in tests.rs. -->
+<!-- Explain who benefits and how. Leave code details to the diff. -->
 
 ## Scope
 
-<!-- Link the verified issue or request. Omit this section for trivial changes.
-Use > [!NOTE] for a deliberate boundary or > [!WARNING] for a risk. -->
+<!-- Link the verified issue or request. Omit for trivial changes.
+Use [!NOTE] for limits and [!WARNING] for risks in a blockquote. -->
 
 ## Verification
 
-<!-- Check only observed results. State limits and why any check is pending.
-Fold commands and long logs into <details>. For UI changes, upload before and
-after screenshots to GitHub without committing PR-only assets. -->
+<!-- Record each result. Check only verified items. Explain gaps. Fold commands and logs in <details>.
+For UI changes, upload before and after screenshots to GitHub. Keep them out of Git. -->
 
-- [ ] Local checks — result
-- [ ] Hosted CI — result
-- [ ] Live use — observed behavior or why untested
+- [ ] Local checks
+- [ ] Hosted CI
+- [ ] Live use
 
-<!-- List contributing agents chronologically (oldest → newest) as `- <Role>: <Model>`.
-Roles: Orchestrator, Execution, Reviewer (optional: Research, Scouting).
-Skip tool boilerplate. Omit unused roles. For human-only PRs, write `- None (human-only PR)`. -->
+<!-- List roles and models in order. Include Research or Scouting if used.
+Remove unused roles and tool boilerplate. For no agents use "- None (human-only PR)". -->
 
 **Involved agents:** chronological
 - Orchestrator: [model]
