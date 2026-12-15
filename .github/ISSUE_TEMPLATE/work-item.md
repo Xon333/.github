@@ -6,10 +6,6 @@ about: Track an outcome, decision or bug and preserve the original request.
 ## Outcome
 <!-- State one observable result in one or two sentences. -->
 
-## Owner intent
-<!-- Quote only the key words and corrections safe to share here.
-Omit if the owner wrote this issue. -->
-
 ## Scope & constraints
 <!-- Include limits, holds, reproduction steps and verified links as needed. -->
 
@@ -22,3 +18,18 @@ Omit if the owner wrote this issue. -->
 - [ ]
 
 **Involved agents:**
+
+<!-- Keep the main text concise and independent of any agent.
+Keep private text and links out of public posts. Never paste secrets or local paths.
+In private repos, link the original issue, PR or comment if it already records the request.
+Otherwise, include relevant owner prompts and corrections verbatim by default when safe.
+For long or sensitive input, link directly to the exact source or retrospective section
+that readers can access. Omit the block if empty. Move the filled block outside this comment.
+
+<details>
+<summary>Owner request and corrections</summary>
+
+> Exact words or a direct source link.
+
+</details>
+-->
