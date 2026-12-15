@@ -20,11 +20,12 @@ about: Track an outcome, decision or bug and preserve the original request.
 **Involved agents:**
 
 <!-- Keep the main text concise and independent of any agent.
-Keep private text and links out of public posts. Never paste secrets or local paths.
+Use only generic examples in public. Keep private text and links out of public posts.
+Never include secrets, personal records, billing details, raw dumps or local paths.
 In private repos, link the original issue, PR or comment if it already records the request.
 Otherwise, include relevant owner prompts and corrections verbatim by default when safe.
-For long or sensitive input, link directly to the exact source or retrospective section
-that readers can access. Omit the block if empty. Move the filled block outside this comment.
+For long input, use a safe link to the exact source or retrospective section.
+Apply the same rules to comments. Omit the block if empty. Move the filled block outside this comment.
 
 <details>
 <summary>Owner request and corrections</summary>
