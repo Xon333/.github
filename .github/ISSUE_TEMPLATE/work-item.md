@@ -3,40 +3,55 @@ name: Work item
 about: Track an outcome, decision or bug and preserve the original request.
 ---
 
-## Outcome
+## Problem
 
-<!-- Who is affected? What should they be able to do, and what blocks them?
-Use one or two short sentences. State the boundary that matters.
-Keep material risks, missing evidence and decisions visible here.
-Suggest a next step only if it changes the choice. Omit unused prompts.
-Check the summary against exclusions and negative tests. Fix contradictions.
-On updates, revise this summary. Leave routine status and counts to GitHub. -->
+<!-- Who is blocked, doing what, and why does it matter? -->
 
-**Read first** — [Original brief and all corrections](URL)
+## Proposed change
 
-**Then read** — [Source and revision](URL) — what it contributed
+<!-- What should become possible? If undecided, use the heading “Decision needed” and state the choice. -->
 
-<!-- Before planning, read the complete original and corrections in order.
-Link exact issues, comments or passages. In private, keep safe verbatim input
-once here in a fold if no original is linkable. Link back in brief replies.
-Then read every named source in full, including external material. Check the
-library first. Verify origin, revision, coverage and freshness of retained
-copies. Identify mirrors and fetch missing or stale material from the original.
-Report access gaps and their impact. For requested repositories, inspect and
-reuse the implementation and tests. Cite paths, revisions and results.
-Explain blockers and adaptations. For each external source distinguish code
-reused or adapted from design inspiration. Link the actual library PR when
-available and safe. Keep the detail below usable without a chat or a specific
-assistant. Give reproducible evidence. Skip tool lists and test totals.
-Replace placeholders and omit unused lines.
-Keep private text and links out of public posts. Never include secrets,
-personal records, billing details, local paths or raw dumps. -->
+<!-- One short sentence per heading. Name affected people and downstream teams
+where it matters. Show scope only when it changes the outcome.
+Add **Still open** for a material gap and its effect (merged vs live).
+Add **Recommendation** only for a useful next choice and explain why.
+Delete unused lines. Check exclusions and update this opening as facts change.
+Leave routine verification and CI checklists out of the summary. -->
 
-<!-- Update the parent in place. Use GitHub sub-issues for independently
-closable outcomes. Keep follow-ups short and link the change. -->
+**Read first** — <!-- State the request and what corrections changed. --> [Original and corrections](URL)
+
+**Then read** — [Primary source and revision](URL) — what it establishes
+
+<!-- Read the complete request and corrections in order, then all named
+originals in full. Keep the operative intent here even if a link goes away.
+Check the library first. Verify origin, revision, coverage and freshness.
+Fetch missing or stale originals. Link the actual library PR when available and safe.
+Cite the exact passage, file or observation that changed the decision.
+Give each source a bullet if several matter. Say what code or tests you
+reused or adapted, or what was only a visual reference. Inspect requested
+implementations and tests. Cite paths, results and any blocker. Give original external sources and
+direct observations priority over local adaptations and summaries.
+For UI work, show the relevant screen or clip here. Link the matching
+PR artifact when available. Label actual and expected behavior.
+Keep durable images in Git when useful and safe for this audience.
+Remove placeholders and empty sections. Keep private text and thread links
+out of public posts. Never include secrets, personal records, billing details,
+local paths or raw dumps. -->
+
+<!-- Update the parent in place. Use native sub-issues for independent outcomes. -->
 
 <details>
 <summary>Implementation and acceptance</summary>
+
+<!-- For a bug, give the steps, expected and actual behavior. For backlog work,
+name the trigger to start and the observable result that closes it.
+Separate observations (revision, conditions, result) from interpretation.
+If unfinished, leave the last confirmed state, next action, where to resume
+and how to tell it worked. Could someone continue with the chat closed?
+
+Optional agent reflection: If a tool, rule or handoff caused avoidable work,
+you can note the evidence and what to change next time here. Skip routine
+recaps and private details. -->
 
 ## Scope & constraints
 <!-- Bound the change. Preserve holds, exceptions and reproduction steps. -->
