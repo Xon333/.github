@@ -4,11 +4,15 @@ about: Review saved links, releases, or external findings against active work, k
 labels: research
 ---
 
-**Problem** — <!-- Whose decision is open, and what is at stake? -->
+## Problem
 
-**Finding** — <!-- What did you learn and how does it change that decision? -->
+<!-- Whose decision is open, and what is at stake? -->
 
-<!-- One short sentence per line. Name affected people and downstream teams
+## Finding
+
+<!-- What did you learn and how does it change that decision? -->
+
+<!-- One short sentence per heading. Name affected people and downstream teams
 where it matters. Show scope only when it changes the outcome.
 Add **Still open** for a material gap and its effect (merged vs live).
 Add **Recommendation** only for a useful next choice and explain why.

@@ -1,8 +1,12 @@
-**Problem** — <!-- Who runs into what, and what does it cost them? -->
+## Problem
 
-**Change** — <!-- What can they do differently with this PR? -->
+<!-- Who runs into what, and what does it cost them? -->
 
-<!-- One short sentence per line. Name affected people and downstream teams
+## Change
+
+<!-- What can they do differently with this PR? -->
+
+<!-- One short sentence per heading. Name affected people and downstream teams
 where it matters. Show scope only when it changes the outcome.
 Add **Still open** for a material gap and its effect (merged vs live).
 Add **Recommendation** only for a useful next choice and explain why.

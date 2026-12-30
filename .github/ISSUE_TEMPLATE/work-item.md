@@ -3,11 +3,15 @@ name: Work item
 about: Track an outcome, decision or bug and preserve the original request.
 ---
 
-**Problem** — <!-- Who is blocked, doing what, and why does it matter? -->
+## Problem
 
-**Proposed change** — <!-- What should become possible? If undecided, name the decision instead. -->
+<!-- Who is blocked, doing what, and why does it matter? -->
 
-<!-- One short sentence per line. Name affected people and downstream teams
+## Proposed change
+
+<!-- What should become possible? If undecided, use the heading “Decision needed” and state the choice. -->
+
+<!-- One short sentence per heading. Name affected people and downstream teams
 where it matters. Show scope only when it changes the outcome.
 Add **Still open** for a material gap and its effect (merged vs live).
 Add **Recommendation** only for a useful next choice and explain why.
