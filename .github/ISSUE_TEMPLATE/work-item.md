@@ -26,10 +26,14 @@ Leave routine verification and CI checklists out of the summary. -->
 originals in full. Keep the operative intent here even if a link goes away.
 Check the library first. Verify origin, revision, coverage and freshness.
 Fetch missing or stale originals. Link the actual library PR when available and safe.
+Cite the exact passage, file or observation that changed the decision.
 Give each source a bullet if several matter. Say what code or tests you
 reused or adapted, or what was only a visual reference. Inspect requested
 implementations and tests. Cite paths, results and any blocker. Give original external sources and
 direct observations priority over local adaptations and summaries.
+For UI work, show the relevant screen or clip here. Link the matching
+PR artifact when available. Label actual and expected behavior.
+Keep durable images in Git when useful and safe for this audience.
 Remove placeholders and empty sections. Keep private text and thread links
 out of public posts. Never include secrets, personal records, billing details,
 local paths or raw dumps. -->

@@ -21,10 +21,15 @@ Leave routine verification and CI checklists out of the summary. -->
 originals in full. Keep the operative intent here even if a link goes away.
 Check the library first. Verify origin, revision, coverage and freshness.
 Fetch missing or stale originals. Link the actual library PR when available and safe.
+Cite the exact passage, file or observation that changed the decision.
 Give each source a bullet if several matter. Say what code or tests you
 reused or adapted, or what was only a visual reference. Inspect requested
 implementations and tests. Cite paths, results and any blocker. Give original external sources and
 direct observations priority over local adaptations and summaries.
+For UI work, show matched before/after images or a short demo. Publish
+useful visual proof as a named PR artifact on the final commit and verify
+it in T3 Artifacts or GitHub. Refresh after pushes.
+Keep durable images in Git when useful and safe for this audience.
 Remove placeholders and empty sections. Keep private text and thread links
 out of public posts. Never include secrets, personal records, billing details,
 local paths or raw dumps. -->
@@ -42,8 +47,7 @@ you can note the evidence and what to change next time here. Skip routine
 recaps and private details. -->
 
 <!-- Link the owning issue once above. Link decisive proof. Skip test totals.
-For UI changes link before and after images uploaded to GitHub. Keep them out
-of Git. Never bury a blocker here. Omit empty sections and unused roles.
+Never bury a blocker here. Omit empty sections and unused roles.
 Credit verified contributors in order, including research when applicable.
 For human-only work use "- None (human-only PR)". -->
 
