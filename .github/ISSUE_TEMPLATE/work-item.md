@@ -43,7 +43,12 @@ local paths or raw dumps. -->
 name the trigger to start and the observable result that closes it.
 Separate observations (revision, conditions, result) from interpretation.
 If unfinished, leave the last confirmed state, next action, where to resume
-and how to tell it worked. Could someone continue with the chat closed? -->
+and how to tell it worked. Could someone continue with the chat closed?
+
+Agent reflection: What caused avoidable work or a poor decision? Check the
+tool, rule or handoff. Fix and verify what is in scope. Only if useful to
+the next contributor, add **Reflection** here with the cause, evidence and
+what to repeat or change. Omit routine recaps and private details. -->
 
 ## Scope & constraints
 <!-- Bound the change. Preserve holds, exceptions and reproduction steps. -->

@@ -43,7 +43,12 @@ local paths or raw dumps. -->
 <!-- Record the decision this evidence supports and what could change it.
 Separate observations (revision, conditions, result) from interpretation.
 If unfinished, leave the last confirmed state, next action, where to resume
-and how to tell it worked. Could someone continue with the chat closed? -->
+and how to tell it worked. Could someone continue with the chat closed?
+
+Agent reflection: What caused avoidable work or a poor decision? Check the
+tool, rule or handoff. Fix and verify what is in scope. Only if useful to
+the next contributor, add **Reflection** here with the cause, evidence and
+what to repeat or change. Omit routine recaps and private details. -->
 
 <!-- Group by topic. Identify verified originals and unconfirmed reports.
 Keep only relevant rows. Separate new public leads from active work.

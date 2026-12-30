@@ -35,7 +35,12 @@ local paths or raw dumps. -->
 <!-- Record the decision, trade-off and what has shipped or remains pending.
 Separate observations (revision, conditions, result) from interpretation.
 If unfinished, leave the last confirmed state, next action, where to resume
-and how to tell it worked. Could someone continue with the chat closed? -->
+and how to tell it worked. Could someone continue with the chat closed?
+
+Agent reflection: What caused avoidable work or a poor decision? Check the
+tool, rule or handoff. Fix and verify what is in scope. Only if useful to
+the next contributor, add **Reflection** here with the cause, evidence and
+what to repeat or change. Omit routine recaps and private details. -->
 
 <!-- Link the owning issue once above. Link decisive proof. Skip test totals.
 For UI changes link before and after images uploaded to GitHub. Keep them out
