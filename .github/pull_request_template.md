@@ -6,6 +6,22 @@ Keep bullets to two lines. Keep private details out of public PRs. -->
 
 <!-- What happens? What should happen? Use one or two sentences. -->
 
+**Read first** — [Original brief and all corrections](URL)
+
+**Then read** — [Named sources and revisions](URL)
+
+<!-- Before planning, read the complete original and corrections in order.
+Link exact issues, comments or passages. In private, keep safe verbatim input
+once here in a fold if no original is linkable. Link back in brief replies.
+Then read every named source in full, including external material. Check the
+library first. Verify origin, revision, coverage and freshness of retained
+copies. Identify mirrors and fetch missing or stale material from the original.
+Report access gaps and their impact. For requested repositories, inspect and
+reuse the implementation and tests. Cite paths, revisions and results.
+Explain blockers and adaptations. Replace placeholders and omit unused lines.
+Keep private text and links out of public posts. Never include secrets,
+personal records, billing details, local paths or raw dumps. -->
+
 ## Change
 
 <!-- Explain who benefits and how. Leave code details to the diff. -->
@@ -31,19 +47,3 @@ Remove unused roles and tool boilerplate. For no agents use "- None (human-only 
 - Orchestrator: [model]
 - Execution: [model]
 - Reviewer: [model]
-
-<!-- Keep the main text concise and independent of any agent.
-Use only generic examples in public. Keep private text and links out of public posts.
-Never include secrets, personal records, billing details, raw dumps or local paths.
-In private repos, link the original issue, PR or comment if it already records the request.
-Otherwise, include relevant owner prompts and corrections verbatim by default when safe.
-For long input, use a safe link to the exact source or retrospective section.
-Apply the same rules to comments. Omit the block if empty. Move the filled block outside this comment.
-
-<details>
-<summary>Owner request and corrections</summary>
-
-> Exact words or a direct source link.
-
-</details>
--->
