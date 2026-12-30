@@ -45,10 +45,9 @@ Separate observations (revision, conditions, result) from interpretation.
 If unfinished, leave the last confirmed state, next action, where to resume
 and how to tell it worked. Could someone continue with the chat closed?
 
-Agent reflection: What caused avoidable work or a poor decision? Check the
-tool, rule or handoff. Fix and verify what is in scope. Only if useful to
-the next contributor, add **Reflection** here with the cause, evidence and
-what to repeat or change. Omit routine recaps and private details. -->
+Optional agent reflection: If a tool, rule or handoff caused avoidable work,
+you can note the evidence and what to change next time here. Skip routine
+recaps and private details. -->
 
 ## Scope & constraints
 <!-- Bound the change. Preserve holds, exceptions and reproduction steps. -->
