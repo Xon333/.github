@@ -13,31 +13,31 @@ Add **Recommendation** only for a useful next choice and explain why.
 Delete unused lines. Check exclusions and update this opening as facts change.
 Leave routine verification and CI checklists out of the summary. -->
 
-**Read first** — [Original brief and all corrections](URL)
+**Read first** — <!-- State the request and what corrections changed. --> [Original and corrections](URL)
 
-**Then read** — [Source and revision](URL) — what you reused, adapted or learned
+**Then read** — [Primary source and revision](URL) — what it establishes
 
-<!-- For several sources use one bullet per source. Name the component or
-behavior adapted, or mark visual reference only. Link the actual Library PR when available and safe.
-Before planning, read the complete original and corrections in order.
-Link exact issues, comments or passages. In private, keep safe verbatim input
-once here in a fold if no original is linkable. Link back in brief replies.
-Then read every named source in full, including external material. Check the
-library first. Verify origin, revision, coverage and freshness of retained
-copies. Identify mirrors and fetch missing or stale material from the original.
-Report access gaps and their impact. For requested repositories, inspect and
-reuse the implementation and tests. Cite paths, revisions and results.
-Explain blockers and adaptations. Keep the detail below usable without a
-chat or a specific assistant. Give reproducible evidence. Skip tool lists and test totals.
-Replace placeholders and omit unused lines.
-Keep private text and links out of public posts. Never include secrets,
-personal records, billing details, local paths or raw dumps. -->
+<!-- Read the complete request and corrections in order, then all named
+originals in full. Keep the operative intent here even if a link goes away.
+Check the library first. Verify origin, revision, coverage and freshness.
+Fetch missing or stale originals. Link the actual library PR when available and safe.
+Give each source a bullet if several matter. Say what code or tests you
+reused or adapted, or what was only a visual reference. Inspect requested
+implementations and tests. Cite paths, results and any blocker. Give original external sources and
+direct observations priority over local adaptations and summaries.
+Remove placeholders and empty sections. Keep private text and thread links
+out of public posts. Never include secrets, personal records, billing details,
+local paths or raw dumps. -->
 
 <details>
 <summary>Scope and evidence</summary>
 
-<!-- Link the owning issue once above. Explain relevant constraints, what
-was tried, the observed result and any remaining work. Link decisive proof.
+<!-- Record the decision, trade-off and what has shipped or remains pending.
+Separate observations (revision, conditions, result) from interpretation.
+If unfinished, leave the last confirmed state, next action, where to resume
+and how to tell it worked. Could someone continue with the chat closed? -->
+
+<!-- Link the owning issue once above. Link decisive proof. Skip test totals.
 For UI changes link before and after images uploaded to GitHub. Keep them out
 of Git. Never bury a blocker here. Omit empty sections and unused roles.
 Credit verified contributors in order, including research when applicable.
